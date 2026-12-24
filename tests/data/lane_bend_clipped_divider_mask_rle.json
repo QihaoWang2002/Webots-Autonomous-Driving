@@ -1,0 +1,14 @@
+{
+  "source": "closed-loop avnav_baseline.wbt run on bend-following, learned SegFormer mask at frame 1700",
+  "note": "Divider off the left border in most near rows; the tracker previously rejected it as too short.",
+  "sim_time_s": 17.01,
+  "gps_x_m": 65.95,
+  "gps_y_m": -0.6,
+  "lane_offset_true_m": 0.304,
+  "shape": [
+    320,
+    640
+  ],
+  "dtype": "uint8",
+  "data": "eNrt3UuOgzAQRdGy97/o/iQ960EUCFXonbOAKIKLjZ0gqgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgG/rfw4MPeVJkMNhHStPihwd185KT4ScO68qkFvk9tkm3/7sc7/W9RfWPa9jAxQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcGtewkp7f14JzJz+tMiU/pTIjP6UyIz+lMiM/pTIjP50yIT+ZMiA/mTIgP50yIT+ZMiA/mTIgP5ESHt/KqS/PxHqbwinQn8iJLo/EepPhehPhPrTIPrToP40SHp/ItSfBonvT4P60yDp/WlQfxokvT8N6k+DpPcnQf1JkOz+JKg/CZLdnwT1J0Gy+5Og/jRIeH8S1J8Eye5PgvqTINn9SVB/EiS+Qad9hP3DKEhnf3uvJUHa+qvUIVCC3fd+9egvOEAFtq49dvgUrMDmta8AFTihv1pLgly/9/fML70/Bdp7VqD+JIj+FKg/BaI/BepPguhPgfpTIPpToP4kiP4UqD8Foj8F6k+C6E+B+lMg+pOg/hTIy/3V79OYClNgQ3/bo0gKnNCfuiSoPwXqDwVe3F+V+z8FtvVXZf2hwI7+yvwrwPb+Sn8KbOnvb/NPfwrUnwJD+zP/ClB/Cgzuz/6LAo1/Cgzrr/wfUICNv3+gQP0pUH8oUH8C1B8K1J8C9YcC9SdA/aFA/SlQfyhQfwLUHwrUnwJv5gtmC2PT"
+}

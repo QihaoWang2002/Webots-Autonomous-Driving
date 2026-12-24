@@ -1,0 +1,14 @@
+{
+  "source": "closed-loop avnav_right_bend.wbt run on bend-following, learned SegFormer mask at frame 870",
+  "note": "Right edge past the right border in most rows; only 11 fully bounded rows spanning 0.6 m.",
+  "sim_time_s": 8.71,
+  "gps_x_m": 78.05,
+  "gps_y_m": 18.9,
+  "lane_offset_true_m": -0.17,
+  "shape": [
+    320,
+    640
+  ],
+  "dtype": "uint8",
+  "data": "eNrt3UFu4kAARNF2c/87JwKyCEIgELhs13u7zKxS/cfGHkUZAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIBWp5MNCOanP6L9CZBkfvojWJ/+yLUnQKLtKZB8fwok258CyfYnQKL9KZBsfwIk2p8AifYnQKL9KZBsfwok258A0R+1/QkQ/aE/0B+eP0B/HL8/AxHrzzpEr3/mwf0Xzx+Q6U+ARPuTIK5/FDZoGt6xLDYgFt+f269v/wY+ldud/M5/vDxhQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAtsjv3yKQ1+L3v7GFzvRHtjT9ka5Nf2R705/ctsTZSE5/FCWnP83pj9rm9Cc6/dFb3dn85YRlF7jYzen6pzr3Xzqr05/s9Ke7Q+RzeYzQn+72k53+hOf+qzv9oTv9CU9/6O78XDH0J7zdPtHqT3kvX/IC5enPZ7xLAD7/Kc/zB8rTn/L0hy70pzz9KQ/9Ke/Nd3pz6E94qx/pDL5P1l91emNH6ZX2txz5qjfH7v7FSO8oH+M9f0gP/UlPf9KjuT8nqz/p0dWf89Sf9OjqzynqT3lU9VdzPPqTXuhs9vlfukfubylrb7r/Si/VXsO3LD0XPv1J76orvo33V/cuoue2u/X+Ct+EFca3zf68lNWf9ijrz1noT3uU9ecI9Kc9yvqzPKn+rE6qP4sT6s/YpPozNKH+bEyqP/sS6s+0pPozK6n+TEqoP2v+W3aaZL3+LHlbX92PcqT6M6L6Uv0Z8I6pvhXyM576UvlZ7kF9Q33fzM9szz/2Gek7/ZnscX1DfV/Lz16ufbH+jKW+VH+GUl8qPyu98MLFWh/tz0LqS/VnnZfuvcPrvs/lZxpS/ZmFWH82IdWfPUjlZwxS/RkC/dF6+7UE+kN/sP7TrynQH/oD/VGVn/7QH/qD9fPTH/pDf+DzH/oD/aE/0B8HDvAHzePN5Q=="
+}

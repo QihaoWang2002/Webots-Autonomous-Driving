@@ -1,0 +1,15 @@
+# Normalise line endings. The team runs a mix of macOS and Windows, so without this
+# every file round-trips between LF and CRLF and diffs become unreadable.
+* text=auto eol=lf
+
+# Webots world and PROTO files are text but are rewritten wholesale by the editor.
+# Keeping them LF avoids spurious whole-file diffs on top of the real changes.
+*.wbt   text eol=lf
+*.proto text eol=lf
+
+# Binary assets must never be line-ending converted.
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.pt  binary
+*.onnx binary
